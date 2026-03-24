@@ -1,0 +1,5 @@
+{
+  "name": "PriceWise Summarizer",
+  "description": "Summarize websites to extract and compare pricing details for smarter buying decisions.",
+  "requestFramePermissions": []
+}
